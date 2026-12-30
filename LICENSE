@@ -1,0 +1,79 @@
+LedgerZero™ — License & Authorship Notice
+==========================================
+
+Copyright © 2026 LedgerZero. All rights reserved.
+LedgerZero™ is a trademark of the LedgerZero project.
+
+This notice applies to the LedgerZero Kit: the rule files, documentation,
+and templates in this folder.
+
+
+1. FREE NON-COMMERCIAL LICENSE (CC BY-NC-ND 4.0)
+------------------------------------------------
+
+The LedgerZero rule files, documentation, and templates in this kit are
+licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives
+4.0 International License (CC BY-NC-ND 4.0).
+
+You are free to:
+
+  - Use & Copy. Download, store, and use these files on your own local
+    machines or private AI workspaces for personal, educational, or
+    internal non-commercial projects.
+
+  - Share Unmodified. Redistribute the original, unmodified LedgerZero Kit
+    (including this LICENSE and NOTICE) free of charge.
+
+Under the following terms:
+
+  - Attribution (BY). You must give appropriate credit to LedgerZero,
+    provide a link to the official source, and retain all copyright and
+    authorship notices.
+
+  - Non-Commercial (NC). You may not use this material for commercial
+    purposes. You may not sell this kit, bundle it into a paid software
+    product, offer it as part of a paid hosted service (SaaS), or use it in
+    paid client consulting without a separate commercial license.
+
+  - No Derivatives (ND). You may not modify, adapt, translate, or build
+    upon these files to distribute your own version, fork, or competing
+    ruleset. (Editing notes\CURRENT.md, notes\HISTORY.md, or adding your
+    operator name to AGENTS.md for your own local use is permitted and
+    intended.)
+
+Full legal text of CC BY-NC-ND 4.0:
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+
+2. COMMERCIAL LICENSING
+-----------------------
+
+If you are a business, agency, developer, or organization wishing to use
+LedgerZero commercially, integrate it into a commercial product, or
+distribute customized versions, a separate commercial license is needed.
+Commercial licensing is pending - enquiries are welcome at
+ledgerzero@mail.com.
+
+
+3. SELF-SERVE USE & NO WARRANTY
+-------------------------------
+
+LedgerZero is a self-serve plain-text governance kit designed to be used
+with the included READ ME, HELP.md, and EXAMPLES files. Users are
+responsible for setting up and configuring their own AI tools.
+
+This software and documentation are provided "AS IS", without warranty of
+any kind, express or implied, and without dedicated technical support. In
+no event shall the creator or copyright holders of LedgerZero be liable
+for any claim, damages, data loss, or AI behavior arising from the use of
+these files.
+
+
+4. AUTHORSHIP & PROVENANCE
+--------------------------
+
+LedgerZero—including its governance architecture, three-tier file
+structure (inbox\, CURRENT.md, HISTORY.md), evidence-marking rules, and
+verification tests—was conceived, designed, and directed by its human
+creator. AI models were used as drafting, formatting, and stress-testing
+instruments under human direction.
