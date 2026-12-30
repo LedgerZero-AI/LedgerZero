@@ -1,6 +1,6 @@
 # LedgerZero
 
-**It's your data. You should keep it.**
+**It's your data. You should Keep it.**
 
 Persistent, shared, evidence-marked memory across all your AIs.
 
