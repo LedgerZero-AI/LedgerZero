@@ -34,7 +34,7 @@ something, and a web chat with no file access gets nothing.
 
 ## Quick Start (about two minutes)
 
-1. Download the Starter Kit (zip) from the official site:
+1. Download the LedgerZero kit (zip) from the official site:
    https://ledgerzero.org/
 2. Unzip it into your project folder and read `READ ME - start here.txt`.
 3. Open a plain AI chat that can read attached files. Attach `AGENTS.md` and
