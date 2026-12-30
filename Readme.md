@@ -2,7 +2,7 @@
 
 **It's your data. You should keep it.**
 
-Persistent, shared, evidence-marked memory across your AIs.
+Persistent, shared, evidence-marked memory across all your AIs.
 
 ## Why LedgerZero?
 
