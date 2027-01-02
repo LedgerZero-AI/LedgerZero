@@ -4,7 +4,7 @@
 
 Persistent, shared, evidence-marked memory across all your AIs.
 
-[![Support LedgerZero on Ko-fi](https://shields.io)](https://ko-fi.com)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/F0Q12CQQXE)
 
 ## Why LedgerZero?
 
