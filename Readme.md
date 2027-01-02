@@ -3,6 +3,7 @@
 **It's your data. You should Keep it.**
 
 Persistent, shared, evidence-marked memory across all your AIs.
+
 [![Support LedgerZero on Ko-fi](https://shields.io)](https://ko-fi.com)
 
 ## Why LedgerZero?
